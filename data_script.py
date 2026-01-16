@@ -7,6 +7,18 @@ django.setup()
 
 from datas.models import Product, Customer, Supplier
 
+def clear_raw_data():
+    try:
+        Supplier.objects.all().delete()
+        Customer.objects.all().delete()
+        Product.objects.all().delete()
+        
+        print("Clear finish")
+        return True
+    except Exception as e:
+        print(f"Clearing fail: {e}")
+        return False
+
 def format_data(raw_data, data_type):
     formated_dataset = []
     try:
@@ -68,22 +80,26 @@ def export_data():
 
     # save to txt
     with open("exported_data.txt", "w", encoding="utf-8") as f:
-        f.write("=== Product Detail ===\n")
+        f.write("products=[\n")
         for product in products:
-            f.write(f"Name:{product.name}, Price:{product.price}, Cost{product.cost}, Stock:{product.stock}\n")
-        f.write("\n=== Customer Detail ===\n")
+            f.write("{"f"Name: {product.name}, Price: {product.price}, Cost: {product.cost}, Stock: {product.stock}""}\n")
+        f.write(']\n')
+        f.write("customers=[\n")
         for customer in customers:
-            f.write(f"Name:{customer.name}, Phone:{customer.phone}, Emal:{customer.email}\n")
-        f.write("\n=== Supplier Detail ===\n")
+            f.write("{"f"Name: {customer.name}, Phone: {customer.phone}, Email: {customer.email}""}\n")
+        f.write(']\n')
+        f.write("suppliers=[\n")
         for supplier in suppliers:
-            f.write(f"Name:{supplier.name}, Phone:{supplier.phone}, Emal:{supplier.email}\n")
+            f.write("{"f"Name: {supplier.name}, Phone: {supplier.phone}, Email: {supplier.email}""}\n")
+        f.write(']\n')
     print("Export finish")
 
 
 if __name__ == "__main__":
 
+    clear_raw_data()
     formated_products = format_data(products, "product")
     formated_customers = format_data(customers, "customer")
     formated_suppliers = format_data(suppliers, "supplier")
     import_data(formated_products,formated_customers,formated_suppliers)
-    #export_data()
+    export_data()

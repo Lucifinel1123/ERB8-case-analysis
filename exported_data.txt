@@ -1,1 +1,66 @@
-=== Product Detail ===
+products=[
+{Name: apple, Price: 3.00, Cost: 1.00, Stock: 50}
+{Name: banana, Price: 2.00, Cost: 0.80, Stock: 120}
+{Name: orange, Price: 4.00, Cost: 1.50, Stock: 85}
+{Name: grape, Price: 9.00, Cost: 4.00, Stock: 30}
+{Name: mango, Price: 7.00, Cost: 2.50, Stock: 45}
+{Name: peach, Price: 5.00, Cost: 2.00, Stock: 60}
+{Name: pear, Price: 3.00, Cost: 1.20, Stock: 90}
+{Name: strawberry, Price: 12.00, Cost: 5.00, Stock: 25}
+{Name: watermelon, Price: 8.00, Cost: 3.00, Stock: 18}
+{Name: pineapple, Price: 6.00, Cost: 2.20, Stock: 22}
+{Name: cherry, Price: 15.00, Cost: 7.00, Stock: 15}
+{Name: blueberry, Price: 18.00, Cost: 9.00, Stock: 10}
+{Name: kiwi, Price: 5.00, Cost: 2.00, Stock: 35}
+{Name: apricot, Price: 4.00, Cost: 1.30, Stock: 55}
+{Name: plum, Price: 6.00, Cost: 2.80, Stock: 40}
+{Name: pomegranate, Price: 10.00, Cost: 4.50, Stock: 20}
+{Name: coconut, Price: 14.00, Cost: 6.00, Stock: 8}
+{Name: fig, Price: 11.00, Cost: 5.00, Stock: 12}
+{Name: raspberry, Price: 16.00, Cost: 7.50, Stock: 9}
+{Name: blackberry, Price: 17.00, Cost: 8.00, Stock: 7}
+]
+customers=[
+{Name: Amy, Phone: 12345678, Email: amy123@gmail.com}
+{Name: Liam, Phone: 87654321, Email: liam456@gmail.com}
+{Name: Olivia, Phone: 19283746, Email: olivia789@gmail.com}
+{Name: Noah, Phone: 23456789, Email: noah012@gmail.com}
+{Name: Emma, Phone: 98765432, Email: emma345@gmail.com}
+{Name: Elijah, Phone: 34567890, Email: elijah678@gmail.com}
+{Name: Charlotte, Phone: 81726354, Email: charlotte901@gmail.com}
+{Name: Lucas, Phone: 45678901, Email: lucas234@gmail.com}
+{Name: Amelia, Phone: 72819364, Email: amelia567@gmail.com}
+{Name: Benjamin, Phone: 56789012, Email: benjamin890@gmail.com}
+{Name: Sophia, Phone: 63728194, Email: sophia135@gmail.com}
+{Name: Henry, Phone: 67890123, Email: henry246@gmail.com}
+{Name: Mia, Phone: 54637281, Email: mia357@gmail.com}
+{Name: Alexander, Phone: 78901234, Email: alex468@gmail.com}
+{Name: Evelyn, Phone: 43526178, Email: evelyn579@gmail.com}
+{Name: James, Phone: 89012345, Email: james680@gmail.com}
+{Name: Abigail, Phone: 32415069, Email: abigail791@gmail.com}
+{Name: Michael, Phone: 90123456, Email: michael802@gmail.com}
+{Name: Emily, Phone: 21304958, Email: emily913@gmail.com}
+{Name: Daniel, Phone: 01234567, Email: daniel024@gmail.com}
+]
+suppliers=[
+{Name: Harper, Phone: 10987654, Email: harper135@gmail.com}
+{Name: Joseph, Phone: 34251607, Email: joseph246@gmail.com}
+{Name: Elizabeth, Phone: 29384756, Email: elizabeth357@gmail.com}
+{Name: David, Phone: 45362718, Email: david468@gmail.com}
+{Name: Ava, Phone: 38475692, Email: ava579@gmail.com}
+{Name: Matthew, Phone: 56473829, Email: matthew680@gmail.com}
+{Name: Sofia, Phone: 47568912, Email: sofia791@gmail.com}
+{Name: Jackson, Phone: 65748392, Email: jackson802@gmail.com}
+{Name: Scarlett, Phone: 58679413, Email: scarlett913@gmail.com}
+{Name: Logan, Phone: 76859412, Email: logan024@gmail.com}
+{Name: Victoria, Phone: 69781234, Email: victoria159@gmail.com}
+{Name: Ryan, Phone: 87962345, Email: ryan260@gmail.com}
+{Name: Grace, Phone: 79863452, Email: grace371@gmail.com}
+{Name: Isaac, Phone: 96874532, Email: isaac482@gmail.com}
+{Name: Chloe, Phone: 85769432, Email: chloe593@gmail.com}
+{Name: Sebastian, Phone: 94857623, Email: sebastian604@gmail.com}
+{Name: Zoe, Phone: 53728196, Email: zoe715@gmail.com}
+{Name: Ethan, Phone: 42819365, Email: ethan826@gmail.com}
+{Name: Luna, Phone: 31928475, Email: luna937@gmail.com}
+{Name: Gabriel, Phone: 20918576, Email: gabriel048@gmail.com}
+]
